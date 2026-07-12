@@ -1,4 +1,4 @@
 # sql Project
-This is my Git Repository
+This is Sql Project
 <br>
 Author Deepanshu sagar
